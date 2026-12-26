@@ -1,0 +1,65 @@
+{
+  "total_tests": 14,
+  "passed": 14,
+  "failed": 0,
+  "success_rate_percent": 100.0,
+  "latency_seconds": 0.109,
+  "results": [
+    {
+      "test": "Tool available: search_restaurants",
+      "passed": true
+    },
+    {
+      "test": "Tool available: get_menu",
+      "passed": true
+    },
+    {
+      "test": "Tool available: add_to_cart",
+      "passed": true
+    },
+    {
+      "test": "Tool available: view_cart",
+      "passed": true
+    },
+    {
+      "test": "Tool available: preview_order",
+      "passed": true
+    },
+    {
+      "test": "Tool available: place_order",
+      "passed": true
+    },
+    {
+      "test": "Tool available: track_order",
+      "passed": true
+    },
+    {
+      "test": "Tool available: cancel_order",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Bengaluru",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Mumbai",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Delhi",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Hyderabad",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Chennai",
+      "passed": true
+    },
+    {
+      "test": "Restaurant search: Pune",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Twiggy Genie - Discover restaurants and dishes based on your taste, budget and food preferences.">
+    <title>Twiggy Genie | Food Discovery</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="logo">🍽️ Twiggy Genie</div>
+
+    <nav id="appNav" hidden>
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#recommendations">Recommendations</a>
+    </nav>
+
+    <div class="auth-nav">
+        <button type="button" id="loginNavBtn"
+                onclick="showAuth('login')">
+            Login
+        </button>
+
+        <button type="button" id="signupNavBtn"
+                onclick="showAuth('signup')">
+            Sign Up
+        </button>
+
+        <button type="button" id="logoutBtn"
+                onclick="logout()" hidden>
+            Logout
+        </button>
+
+        <span id="userStatus">Guest</span>
+    </div>
+</header>
+
+<!-- LOGIN AND SIGNUP SECTION -->
+<section class="auth-section" id="authSection">
+    <div class="auth-card">
+
+        <div class="auth-tabs">
+            <button type="button" onclick="showAuth('login')">
+                Login
+            </button>
+
+            <button type="button" onclick="showAuth('signup')">
+                Sign Up
+            </button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm">
+            <h2>Welcome Back! 👋</h2>
+            <p>Login to your Twiggy Genie account to discover food.</p>
+
+            <label for="loginEmail">Email</label>
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="loginPassword">Password</label>
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signupForm" hidden>
+            <h2>Create Your Account</h2>
+            <p>Join Twiggy Genie and discover your favourite food.</p>
+
+            <label for="signupName">Full Name</label>
+            <input
+                type="text"
+                id="signupName"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="signupEmail">Email</label>
+            <input
+                type="email"
+                id="signupEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <label for="signupPassword">Password</label>
+            <input
+                type="password"
+                id="signupPassword"
+                placeholder="Create a password"
+                required
+            >
+
+            <label for="signupCity">City</label>
+            <input
+                type="text"
+                id="signupCity"
+                placeholder="Enter your city"
+                required
+            >
+
+            <label for="signupAddress">Address</label>
+            <input
+                type="text"
+                id="signupAddress"
+                placeholder="Enter your address"
+                required
+            >
+
+            
+<select id="signupDiet" required>
+    <option value="veg">Vegetarian</option>
+    <option value="nonveg">Non-Vegetarian</option>
+    <option value="jain">Jain</option>
+    <option value="eggetarian">Eggetarian</option>
+</select>
+
+            <input
+                type="text"
+                id="signupAllergens"
+                placeholder="peanuts, dairy">
+
+            <label for="signupBudget">Budget (₹)</label>
+            <input
+                type="number"
+                id="signupBudget"
+                value="500"
+                min="1"
+                required
+            >
+
+            <button type="submit">Create Account</button>
+        </form>
+
+        <p id="authMessage" role="status"></p>
+
+    </div>
+</section>
+
+<!-- PROTECTED CONTENT: AVAILABLE AFTER LOGIN -->
+<main id="protectedContent" hidden>
+
+    <!-- HOME SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">YOUR PERSONAL FOOD COMPANION</p>
+
+            <h1>Discover Food<br>You'll Love ❤️</h1>
+
+            <p>
+                Find amazing restaurants and delicious dishes
+                based on your taste, budget and preferences.
+            </p>
+
+            <a href="#explore" class="explore-btn">
+                Explore Food
+            </a>
+        </div>
+    </section>
+
+    <!-- RESTAURANT SEARCH -->
+    <section class="search-section" id="explore">
+        <h2>Find Your Favourite Food 🍕</h2>
+
+        <p>
+            Search restaurants based on your location and cuisine.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter your city"
+            >
+
+            <select id="cuisine">
+                <option value="">Select Cuisine</option>
+                <option value="South Indian">South Indian</option>
+                <option value="North Indian">North Indian</option>
+                <option value="Chinese">Chinese</option>
+                <option value="Italian">Italian</option>
+            </select>
+
+            <button type="button" id="searchBtn">
+                Search Restaurants
+            </button>
+
+        </div>
+    </section>
+
+    <!-- RESTAURANT RECOMMENDATIONS -->
+    <section class="results-section" id="recommendations">
+        <h2>Restaurant Recommendations ❤️</h2>
+
+        <div id="restaurantResults">
+            <p>
+                Search for restaurants to discover delicious food.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Twiggy Genie. Discover food you'll love.</p>
+    <p>Made with love for food lovers.</p>
+</footer>
+
+<script src="./script.js?v=4" defer></script>
+
+</body>
+</html>

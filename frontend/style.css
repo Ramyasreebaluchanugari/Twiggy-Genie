@@ -1,0 +1,403 @@
+
+/* =====================================
+   TWIGGY GENIE - COMPLETE WEBSITE DESIGN
+===================================== */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf6;
+    color: #292929;
+    line-height: 1.6;
+}
+
+/* HIDE ELEMENTS */
+[hidden] {
+    display: none !important;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ff7043;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+.navbar nav a:hover {
+    color: #ff7043;
+}
+
+/* AUTH NAVIGATION BUTTONS */
+
+.auth-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.auth-nav button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #ff7043;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.auth-nav button:hover {
+    background: #e85b30;
+}
+
+#userStatus {
+    font-weight: bold;
+    color: #444;
+}
+
+/* =====================================
+   LOGIN AND SIGNUP SECTION
+===================================== */
+
+.auth-section {
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+    background:
+        linear-gradient(rgba(255, 112, 67, 0.08),
+                        rgba(255, 250, 246, 0.95));
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 35px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.10);
+}
+
+.auth-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.auth-tabs button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #fff0e9;
+    color: #e85b30;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-tabs button:hover {
+    background: #ff7043;
+    color: white;
+}
+
+.auth-card h2 {
+    color: #ff7043;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.auth-card form > p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.auth-card label {
+    display: block;
+    margin: 13px 0 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.auth-card input,
+.auth-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: white;
+}
+
+.auth-card input:focus,
+.auth-card select:focus {
+    border-color: #ff7043;
+    box-shadow: 0 0 0 2px rgba(255,112,67,0.12);
+}
+
+.auth-card form button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    background: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.auth-card form button:hover {
+    background: #e85b30;
+}
+
+#authMessage {
+    margin-top: 18px;
+    color: #d35400;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   PROTECTED HOME / HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 70px 7%;
+    color: white;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("images/food-background.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #ffb18e;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #ff7043;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.explore-btn:hover {
+    background: #e85b30;
+}
+
+/* =====================================
+   RESTAURANT SEARCH
+===================================== */
+
+.search-section,
+.results-section {
+    padding: 65px 5%;
+    text-align: center;
+}
+
+.search-section h2,
+.results-section h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.search-section p {
+    color: #666;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.search-box input,
+.search-box select {
+    padding: 15px;
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 15px;
+    background: white;
+}
+
+.search-box input:focus,
+.search-box select:focus {
+    outline: none;
+    border-color: #ff7043;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    background: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #e85b30;
+}
+
+/* =====================================
+   RESTAURANT RESULTS
+===================================== */
+
+#restaurantResults {
+    margin-top: 25px;
+}
+
+.restaurant-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 280px;
+    margin: 15px;
+    padding: 22px;
+    text-align: left;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 20px rgba(0,0,0,0.12);
+}
+
+.restaurant-card h3 {
+    color: #ff7043;
+    margin-bottom: 12px;
+}
+
+.restaurant-card p {
+    margin: 7px 0;
+    color: #555;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #292929;
+    color: white;
+}
+
+/* =====================================
+   MOBILE RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .auth-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box select,
+    .search-box button {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .auth-card {
+        padding: 25px 20px;
+    }
+
+    .restaurant-card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
