@@ -3,7 +3,7 @@
    TWIGGY GENIE - COMPLETE FRONTEND JAVASCRIPT
 ========================================= */
 
-const API_URL = "http://127.0.0.1:8002";
+const API_URL = "https://twiggy-genie-nv4f.onrender.com";
 
 // =========================================
 // AUTHENTICATION
