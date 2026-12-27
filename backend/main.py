@@ -1,4 +1,4 @@
-
+from backend.database_loader import load_dataset_to_db
 import secrets
 
 from fastapi import FastAPI, Query, HTTPException, Depends
@@ -29,6 +29,7 @@ from backend.auth import (
 # =====================================
 
 Base.metadata.create_all(bind=engine)
+load_dataset_to_db()
 
 
 # =====================================
