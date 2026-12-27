@@ -43,7 +43,7 @@ app = FastAPI(
 
 security = HTTPBearer()
 
-    app.add_middleware(
+app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://twiggy-genie-ui-nqbm.onrender.com",
